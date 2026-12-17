@@ -1,0 +1,166 @@
+{
+  "total_articles": 2225,
+  "train_articles": 1780,
+  "test_articles": 445,
+  "split_ratio": "80% Train / 20% Test (Stratified)",
+  "random_state": 42,
+  "vocab_size": 25293,
+  "stopword_count": 198,
+  "training_duration_sec": 3.68,
+  "category_stats": [
+    {
+      "Kategori": "business",
+      "Jumlah Artikel": 510,
+      "Rata-rata Kata Artikel": 328.9,
+      "Rata-rata Kata Ringkasan": 139.9
+    },
+    {
+      "Kategori": "entertainment",
+      "Jumlah Artikel": 386,
+      "Rata-rata Kata Artikel": 330.6,
+      "Rata-rata Kata Ringkasan": 144.0
+    },
+    {
+      "Kategori": "politics",
+      "Jumlah Artikel": 417,
+      "Rata-rata Kata Artikel": 454.0,
+      "Rata-rata Kata Ringkasan": 195.7
+    },
+    {
+      "Kategori": "sport",
+      "Jumlah Artikel": 511,
+      "Rata-rata Kata Artikel": 329.3,
+      "Rata-rata Kata Ringkasan": 143.2
+    },
+    {
+      "Kategori": "tech",
+      "Jumlah Artikel": 401,
+      "Rata-rata Kata Artikel": 502.7,
+      "Rata-rata Kata Ringkasan": 213.8
+    }
+  ],
+  "top_high_idf": [
+    {
+      "Kata": "zombic",
+      "Bobot IDF": 7.7918
+    },
+    {
+      "Kata": "aa",
+      "Bobot IDF": 7.7918
+    },
+    {
+      "Kata": "zomba",
+      "Bobot IDF": 7.7918
+    },
+    {
+      "Kata": "zvonareva",
+      "Bobot IDF": 7.7918
+    },
+    {
+      "Kata": "zutons",
+      "Bobot IDF": 7.7918
+    },
+    {
+      "Kata": "zogbia",
+      "Bobot IDF": 7.7918
+    },
+    {
+      "Kata": "zubair",
+      "Bobot IDF": 7.7918
+    },
+    {
+      "Kata": "zornotza",
+      "Bobot IDF": 7.7918
+    },
+    {
+      "Kata": "zooropa",
+      "Bobot IDF": 7.7918
+    },
+    {
+      "Kata": "impostor",
+      "Bobot IDF": 7.7918
+    },
+    {
+      "Kata": "impossibly",
+      "Bobot IDF": 7.7918
+    },
+    {
+      "Kata": "imposes",
+      "Bobot IDF": 7.7918
+    },
+    {
+      "Kata": "importing",
+      "Bobot IDF": 7.7918
+    },
+    {
+      "Kata": "importers",
+      "Bobot IDF": 7.7918
+    },
+    {
+      "Kata": "implored",
+      "Bobot IDF": 7.7918
+    }
+  ],
+  "top_low_idf": [
+    {
+      "Kata": "said",
+      "Bobot IDF": 1.1737
+    },
+    {
+      "Kata": "also",
+      "Bobot IDF": 1.5692
+    },
+    {
+      "Kata": "year",
+      "Bobot IDF": 1.6285
+    },
+    {
+      "Kata": "would",
+      "Bobot IDF": 1.6704
+    },
+    {
+      "Kata": "one",
+      "Bobot IDF": 1.7257
+    },
+    {
+      "Kata": "new",
+      "Bobot IDF": 1.8041
+    },
+    {
+      "Kata": "last",
+      "Bobot IDF": 1.8742
+    },
+    {
+      "Kata": "us",
+      "Bobot IDF": 1.9453
+    },
+    {
+      "Kata": "could",
+      "Bobot IDF": 1.9497
+    },
+    {
+      "Kata": "two",
+      "Bobot IDF": 1.9599
+    },
+    {
+      "Kata": "time",
+      "Bobot IDF": 1.9912
+    },
+    {
+      "Kata": "first",
+      "Bobot IDF": 2.0329
+    },
+    {
+      "Kata": "people",
+      "Bobot IDF": 2.0392
+    },
+    {
+      "Kata": "mr",
+      "Bobot IDF": 2.0698
+    },
+    {
+      "Kata": "world",
+      "Bobot IDF": 2.1823
+    }
+  ]
+}
